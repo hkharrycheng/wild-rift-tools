@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-11-30 07:17",
+ "fetched_at": "2026-12-01 01:31",
  "official": [
   {
    "title": "Rek’Sai Champion Overview",
-   "url": "https://www.youtube.com/watch?v=3CpZ43ap3w8",
+   "url": "https://youtu.be/Y-zBmUNLV2I",
    "category": "Game Updates",
    "published": "2026-11-29",
    "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/871c0e19a755732fb18f0d46b4a8fb5e601d853b-1920x1080.jpg?accountingTag=WR",
@@ -1020,6 +1020,13 @@
  ],
  "youtube": [
   {
+   "title": "Rek'Sai Champion Overview | Gameplay – League of Legends: Wild Rift",
+   "videoId": "3CpZ43ap3w8",
+   "url": "https://www.youtube.com/watch?v=3CpZ43ap3w8",
+   "published": "2026-11-29",
+   "thumbnail": "https://i.ytimg.com/vi/3CpZ43ap3w8/hqdefault.jpg"
+  },
+  {
    "title": "Sylas Champion Overview | Gameplay – League of Legends: Wild Rift",
    "videoId": "zNKARD2vfhM",
    "url": "https://www.youtube.com/watch?v=zNKARD2vfhM",
@@ -1116,13 +1123,6 @@
    "url": "https://www.youtube.com/watch?v=bXAbROAXWOw",
    "published": "2025-10-20",
    "thumbnail": "https://i.ytimg.com/vi/bXAbROAXWOw/hqdefault.jpg"
-  },
-  {
-   "title": "Vel’Koz Champion Overview | Gameplay - League of Legends: Wild Rift",
-   "videoId": "Az2vsyDBUuw",
-   "url": "https://www.youtube.com/watch?v=Az2vsyDBUuw",
-   "published": "2025-09-11",
-   "thumbnail": "https://i.ytimg.com/vi/Az2vsyDBUuw/hqdefault.jpg"
   }
  ]
 }
