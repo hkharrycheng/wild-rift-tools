@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25 22:37",
+ "fetched_at": "2026-12-26 05:14",
  "official": [
   {
    "title": "Wild Rift Patch Notes 7.3i",
@@ -178,20 +178,20 @@
    "description": "Welcome to Patch 7.2, one of our biggest gameplay updates!"
   },
   {
-   "title": "Patch 7.2 Enchantment System Rework",
-   "url": "https://wildrift.leagueoflegends.com/en-gb/news/game-updates/patch-7-2-enchantment-system-rework",
-   "category": "Game Updates",
-   "published": "2026-07-03",
-   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d059591548cb7be9e9d1ec6828112768eda394e-7680x4320.jpg?accountingTag=WR",
-   "description": "In Patch 7.2, we’re overhauling the Enchantment System"
-  },
-  {
    "title": "Patch 7.2 Ranked Changes",
    "url": "https://wildrift.leagueoflegends.com/en-gb/news/game-updates/patch-7-2-ranked-changes",
    "category": "Game Updates",
    "published": "2026-07-03",
    "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/3731c302cb9f66afb8cce365c54a78dfb6874c1d-7308x4608.jpg?accountingTag=WR",
    "description": "We’re making adjustments to Ranked in Patch 7.2"
+  },
+  {
+   "title": "Patch 7.2 Enchantment System Rework",
+   "url": "https://wildrift.leagueoflegends.com/en-gb/news/game-updates/patch-7-2-enchantment-system-rework",
+   "category": "Game Updates",
+   "published": "2026-07-03",
+   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d059591548cb7be9e9d1ec6828112768eda394e-7680x4320.jpg?accountingTag=WR",
+   "description": "In Patch 7.2, we’re overhauling the Enchantment System"
   },
   {
    "title": "Wild Rift Patch Notes 7.1h",
